@@ -1,5 +1,7 @@
 # Bright-xr
 
+**共同开发**　[CZH17-gif](https://github.com/CZH17-gif) 与 [Doribelove](https://github.com/Doribelove)
+
 ## D1 分装与载碗交付
 
 XR Harness 同步读取 425 的头部和双腕相机，跟踪每只碗中各色积木的数量。Case 3 在两红进入黄碗、一蓝进入薄荷绿碗后复核库存。Case 4、6 将分装、从错碗取回积木和端碗交付写入同一条 WALL-X 指令，百炼用两组新画面复核疑似错放。[六个 Case 的工单、安装与启动](d1_harness/README.md)
