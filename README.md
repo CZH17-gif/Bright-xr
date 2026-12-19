@@ -1,20 +1,8 @@
 # BRIGHT · Agent + Harness + WALL-X
 
+**共同开发**　[CZH17-gif](https://github.com/CZH17-gif) 与 [Doribelove](https://github.com/Doribelove)
+
 BRIGHT 是具亮计划黑客松的双臂机器人项目，用双臂折叠并收纳方巾，按颜色分拣积木。
-
-## 实机演示
-
-### D4 · 方巾折叠入框
-
-双臂将方巾连续对折两次，右爪把折好的方巾放进黑框。动图以 2 倍速播放。
-
-![双臂折叠方巾，右爪将方巾放入黑框后撤离](media/d4-towel-fold.gif)
-
-### D1 · 红蓝积木分碗
-
-机器人从混色积木中依次挑出两块红色积木放进黄碗，再把一块蓝色积木放进绿碗。动图以 2 倍速播放。
-
-![两块红积木进入黄碗，一块蓝积木进入绿碗](media/d1-block-sorting.gif)
 
 ## 系统架构
 
