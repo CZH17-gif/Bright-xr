@@ -1,5 +1,7 @@
 # D1 红积木入黄碗 · Case 1 / Case 2
 
+**共同开发**　[CZH17-gif](https://github.com/CZH17-gif) 与 [Doribelove](https://github.com/Doribelove)
+
 两题使用同一条 EX001 → WALL-X 同步推理链路。harness 在 425 上配对头部和双腕的带时间戳画面，用头部图判断碗内库存和积木位置。现场输入 `start` 后，它把官方指令交给 Client；达到收尾条件后请求 Client 停止，并等待两次新的空闲状态回报。
 
 | 工单 | 发给 WALL-X 的原句 | 现场判分 |
