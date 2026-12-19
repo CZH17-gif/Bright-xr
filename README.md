@@ -2,19 +2,14 @@
 
 BRIGHT 是具亮计划黑客松的双臂机器人项目，用双臂折叠并收纳方巾，按颜色分拣积木。
 
-## 实机演示
+## 双臂操作与仿真
 
-### D4 · 方巾折叠入框
+[五项 Isaac Sim 仿真演示](https://czh17-gif.github.io/portfolio/) · [控制器和逐步记录](https://github.com/CZH17-gif/wall-x/tree/main/examples/isaac_sim)
 
-双臂将方巾连续对折两次，右爪把折好的方巾放进黑框。动图以 2 倍速播放。
+现场团队用 WALL-X 驱动双臂折叠方巾和分拣积木。本仓库保留实机三视角观察器和离线回放工具。下面的录像来自我在 RTX 5090 上跑的 EX001 仿真，使用任务控制器和 WALL-OSS-0.5 的右手位置修正。
 
-![双臂折叠方巾，右爪将方巾放入黑框后撤离](media/d4-towel-fold.gif)
-
-### D1 · 红蓝积木分碗
-
-机器人从混色积木中依次挑出两块红色积木放进黄碗，再把一块蓝色积木放进绿碗。动图以 2 倍速播放。
-
-![两块红积木进入黄碗，一块蓝积木进入绿碗](media/d1-block-sorting.gif)
+- [分装积木](https://czh17-gif.github.io/portfolio/#d1) · [定向擦板](https://czh17-gif.github.io/portfolio/#d2) · [旋盖封存](https://czh17-gif.github.io/portfolio/#d3) · [折巾收纳](https://czh17-gif.github.io/portfolio/#d4) · [USB 插接](https://czh17-gif.github.io/portfolio/#d5)
+- [折巾双臂回放](https://czh17-gif.github.io/portfolio/#d4-replay/26.24) 根据同次运行的关节角和布面节点重建外景，可逐帧查看试提时的四角间距。
 
 ## 系统架构
 
