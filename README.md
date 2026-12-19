@@ -1,5 +1,7 @@
 # BRIGHT · Agent + Harness + WALL-X
 
+**共同开发**　[CZH17-gif](https://github.com/CZH17-gif) 与 [Doribelove](https://github.com/Doribelove)
+
 BRIGHT 是具亮计划黑客松的双臂机器人项目，用双臂折叠并收纳方巾，按颜色分拣积木。
 
 ## 实机源码

@@ -1,5 +1,7 @@
 # D1 订单分装与载碗交付
 
+**共同开发**　[CZH17-gif](https://github.com/CZH17-gif) 与 [Doribelove](https://github.com/Doribelove)
+
 XR Harness 在 425 的 EX001 Client 容器内按相机源时间配对头部、左腕和右腕画面，用 OpenCV 分别读出黄碗、薄荷绿碗内各色积木的数量。现场输入 `start` 后，官方 WALL-X Client 执行动作。Harness 负责起点检查、库存和阶段判断、停机确认与取证。Case 4、6 可在 106 加入百炼视觉复核。
 
 [Case 1 和 Case 2 现场包](field-versions/) · [早期双工单版源码](https://github.com/CZH17-gif/Bright-xr/tree/6601e0e6d5e0a6ca33b76335f39e503deb1ca0fb/d1_harness)
