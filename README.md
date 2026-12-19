@@ -2,11 +2,20 @@
 
 BRIGHT 是具亮计划黑客松的双臂机器人项目，用双臂折叠并收纳方巾，按颜色分拣积木。
 
-## 双臂操作与仿真
+## 实机源码
+
+| 任务 | 源码入口 | 离线验证 |
+| --- | --- | --- |
+| [D1 · 积木分装与送碗](d1_harness/) | [六组工单](d1_harness/work_order.py) · [库存识别](d1_harness/rsi_vision.py) · [现场控制](d1_harness/field.py) · [错放恢复](d1_harness/delivery_recovery.py) | [双端回放](d1_harness/dual_replay.py) · [验证记录](d1_harness/verification.json) |
+| [D4 · 方巾对折](d4_harness/) | [动作阶段](d4_harness/case_coach.py) · [三视角观察](d4_harness/field/) · [布面运动](d4_harness/cloth_motion.py) | [离线回放](d4_harness/replay.py) · [验证记录](d4_harness/validation/) |
+
+[下载实机源码 ZIP](https://github.com/CZH17-gif/Bright-xr/archive/refs/heads/main.zip) · [现场采集工具](Bright425Link/) · [D1 现场包](d1_harness/field-versions/)
+
+## Isaac Sim 仿真
 
 [五项 Isaac Sim 仿真演示](https://czh17-gif.github.io/portfolio/) · [控制器和逐步记录](https://github.com/CZH17-gif/wall-x/tree/main/examples/isaac_sim)
 
-现场团队用 WALL-X 驱动双臂折叠方巾和分拣积木。本仓库保留实机三视角观察器和离线回放工具。下面的录像来自我在 RTX 5090 上跑的 EX001 仿真，使用任务控制器和 WALL-OSS-0.5 的右手位置修正。
+我在 RTX 5090 上运行了五项 EX001 仿真。任务控制器负责双臂运动，WALL-OSS-0.5 提供右手位置修正。
 
 - [分装积木](https://czh17-gif.github.io/portfolio/#d1) · [定向擦板](https://czh17-gif.github.io/portfolio/#d2) · [旋盖封存](https://czh17-gif.github.io/portfolio/#d3) · [折巾收纳](https://czh17-gif.github.io/portfolio/#d4) · [USB 插接](https://czh17-gif.github.io/portfolio/#d5)
 - [折巾双臂回放](https://czh17-gif.github.io/portfolio/#d4-replay/26.24) 根据同次运行的关节角和布面节点重建外景，可逐帧查看试提时的四角间距。
@@ -28,7 +37,7 @@ BRIGHT 是具亮计划黑客松的双臂机器人项目，用双臂折叠并收�
 | 本机图像复核 | Ollama 接收主视、左腕、右腕拼图，返回对物体、夹持状态和遮挡的描述。适配器调用 `POST http://127.0.0.1:11434/api/chat`，无需 API 密钥。[适配器](d4_harness/qwen_local.py) · [Ollama API](https://docs.ollama.com/api/chat) |
 | 云端图像复核 | 百炼使用 `/compatible-mode/v1/chat/completions`，对应配置为 `AGENT_CHAT_URL`、`AGENT_MODEL`（如 `qwen3.8-flash`）和 `AGENT_API_KEY`。DeepSeek 使用 `https://api.deepseek.com/chat/completions` 和 `DEEPSEEK_API_KEY`。[环境变量示例](.env.example) |
 
-## 离线回放与测试
+## D4 离线回放与测试
 
 在仓库根目录打开 PowerShell，用 Python 3.12 建立环境。后续命令均在 `d4_harness` 目录运行。
 
